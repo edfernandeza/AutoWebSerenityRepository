@@ -7,10 +7,10 @@ import org.junit.runner.RunWith;
 @RunWith(CucumberWithSerenity.class)
 @CucumberOptions(
         features = "src/test/resources/features",
-        glue = "starter.stepDefinition", // Asegúrate que este es el paquete correcto de tus Steps
+        glue = "stepDefinition",
         snippets = CucumberOptions.SnippetType.CAMELCASE,
         plugin = {"pretty"},
-        tags = "@login"
+        tags = "@Login"
 )
 public class RunnerCucumberTest {
 }

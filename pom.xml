@@ -9,7 +9,7 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
-    <name>Sample Serenity BDD project using JUnit 5</name>
+    <name>Serenity BDD con uso de JUnit 5</name>
 
     <properties>
         <serenity.version>4.2.30</serenity.version>

@@ -1,5 +1,10 @@
-Feature: Login en Orange HRM
+Feature: Login en oficina virtual
 
-  @login
-  Scenario: Se realiza un login exitoso
-    Given Usuario realiza el login del aplicativo
+  @Login @regresion @OV_TC19
+  Scenario Outline: Login Exitoso
+    Given el usuario navega a la pagina OV
+    Then el usuario ingresa las credenciales para autenticacion "<email>"
+
+    Examples:
+      | email   |
+      | a@prueba.com |
